@@ -1,13 +1,13 @@
 {
-"generated": "2026-11-28T12:03:42Z",
-"start": "2026-08-31",
-"end": "2026-11-28",
+"generated": "2026-11-29T12:16:42Z",
+"start": "2026-09-01",
+"end": "2026-11-29",
 "rows": [
 {
 "kind": "source",
 "key": "(direct)",
 "label": "Direct of onbekend",
-"value": 107,
+"value": 108,
 "group": "Direct"
 },
 {
@@ -77,7 +77,7 @@
 "kind": "country",
 "key": "US",
 "label": "United States",
-"value": 55,
+"value": 56,
 "group": ""
 },
 {
@@ -105,7 +105,7 @@
 "kind": "country",
 "key": "BR",
 "label": "Brazil",
-"value": 15,
+"value": 16,
 "group": ""
 },
 {
@@ -294,7 +294,7 @@
 "kind": "device",
 "key": "tablet",
 "label": "Tablet",
-"value": 39,
+"value": 41,
 "group": ""
 },
 {
@@ -315,7 +315,7 @@
 "kind": "browser",
 "key": "Chrome",
 "label": "Chrome",
-"value": 230,
+"value": 232,
 "group": ""
 },
 {
@@ -357,7 +357,7 @@
 "kind": "system",
 "key": "macOS",
 "label": "macOS",
-"value": 16,
+"value": 18,
 "group": ""
 },
 {
@@ -601,14 +601,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-11-28T12:03:42Z",
+"label": "2026-11-29T12:16:42Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-08-31",
+"label": "2026-09-01",
 "value": 0,
 "group": ""
 }
