@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-30T14:06:05Z",
- "start": "2026-09-02",
- "end": "2026-11-30",
+ "generated": "2026-12-01T21:41:33Z",
+ "start": "2026-09-03",
+ "end": "2026-12-01",
  "hits": {
   "error": 404
  },
@@ -68,7 +68,7 @@
    {
     "id": "Chrome",
     "name": "Chrome",
-    "count": 237
+    "count": 241
    },
    {
     "id": "Safari",
@@ -88,7 +88,7 @@
    {
     "id": "Windows",
     "name": "Windows",
-    "count": 217
+    "count": 221
    },
    {
     "id": "iOS",
@@ -128,7 +128,7 @@
    {
     "id": "desktop",
     "name": "",
-    "count": 208
+    "count": 212
    },
    {
     "id": "desktophd",
@@ -163,7 +163,7 @@
    {
     "id": "IN",
     "name": "India",
-    "count": 29
+    "count": 33
    },
    {
     "id": "CA",
@@ -348,6 +348,11 @@
    {
     "id": "84550",
     "name": "london-system-trap",
+    "count": 4
+   },
+   {
+    "id": "85423",
+    "name": "caro-kann-mate-in-6",
     "count": 4
    },
    {
