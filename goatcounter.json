@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-01T21:41:33Z",
- "start": "2026-09-03",
- "end": "2026-12-01",
+ "generated": "2026-12-03T02:47:15Z",
+ "start": "2026-09-05",
+ "end": "2026-12-03",
  "hits": {
   "error": 404
  },
@@ -9,13 +9,13 @@
   "stats": [
    {
     "name": "",
-    "count": 109,
+    "count": 110,
     "ref_scheme": "o"
    },
    {
     "id": "YouTube",
     "name": "YouTube",
-    "count": 72,
+    "count": 76,
     "ref_scheme": "c"
    },
    {
@@ -68,7 +68,7 @@
    {
     "id": "Chrome",
     "name": "Chrome",
-    "count": 241
+    "count": 242
    },
    {
     "id": "Safari",
@@ -88,7 +88,7 @@
    {
     "id": "Windows",
     "name": "Windows",
-    "count": 221
+    "count": 222
    },
    {
     "id": "iOS",
@@ -128,7 +128,7 @@
    {
     "id": "desktop",
     "name": "",
-    "count": 212
+    "count": 213
    },
    {
     "id": "desktophd",
@@ -163,7 +163,7 @@
    {
     "id": "IN",
     "name": "India",
-    "count": 33
+    "count": 34
    },
    {
     "id": "CA",
