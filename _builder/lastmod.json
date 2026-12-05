@@ -1,11 +1,11 @@
 {
 "/": {
-"d": "2026-12-03",
-"h": "eb1d04b52d61b205"
+"d": "2026-12-05",
+"h": "f96b372c9c8f64dc"
 },
 "/analyze/": {
-"d": "2026-11-21",
-"h": "6b3032ce27a94caf"
+"d": "2026-12-05",
+"h": "15abda926f2931d4"
 },
 "/contact/": {
 "d": "2026-11-21",
@@ -20,8 +20,8 @@
 "h": "5d6b40fb1a8d0777"
 },
 "/opponent/": {
-"d": "2026-11-21",
-"h": "89dc4616fac68de9"
+"d": "2026-12-05",
+"h": "11ef899b130c2f09"
 },
 "/patterns/": {
 "d": "2026-11-21",
@@ -108,88 +108,96 @@
 "h": "b6754360ec3ffd98"
 },
 "/traps/": {
-"d": "2026-11-21",
-"h": "36b62302661a0857"
+"d": "2026-12-05",
+"h": "e45fae8e5e0660fe"
 },
 "/traps/blackburne-shilling-gambit/": {
-"d": "2026-11-21",
-"h": "9c9342e97c33bf5e"
+"d": "2026-12-05",
+"h": "a2f2d7e1b9dcc0cc"
 },
 "/traps/caro-kann-smothered-mate/": {
-"d": "2026-11-21",
-"h": "14f7f2bbf0efebec"
+"d": "2026-12-05",
+"h": "37a5b82b173a9452"
 },
 "/traps/damiano-defence/": {
-"d": "2026-11-21",
-"h": "056dab331e733879"
+"d": "2026-12-05",
+"h": "0449b44fd79d63c6"
 },
 "/traps/elephant-trap/": {
-"d": "2026-11-21",
-"h": "66e2cec205ca163e"
+"d": "2026-12-05",
+"h": "9c5fe2c74eafb095"
 },
 "/traps/englund-gambit/": {
-"d": "2026-11-21",
-"h": "30d875fbcfcb5363"
+"d": "2026-12-05",
+"h": "fc7dbdc9adfa8c91"
 },
 "/traps/fishing-pole-trap/": {
-"d": "2026-11-21",
-"h": "371d2d871cebdb9a"
+"d": "2026-12-05",
+"h": "027cad0f5ffeb64a"
 },
 "/traps/fried-liver-attack/": {
-"d": "2026-11-21",
-"h": "6fd0f5480e8230cc"
+"d": "2026-12-05",
+"h": "2195276fee976b81"
 },
 "/traps/froms-gambit/": {
-"d": "2026-11-21",
-"h": "eb502023998aa0ba"
+"d": "2026-12-05",
+"h": "1173087baa9b5870"
 },
 "/traps/halloween-gambit/": {
-"d": "2026-11-21",
-"h": "b2a2a084a1d03f7a"
+"d": "2026-12-05",
+"h": "4a9a3608732ddb5e"
 },
 "/traps/kieninger-trap/": {
-"d": "2026-11-21",
-"h": "627c4974a24b1fe9"
+"d": "2026-12-05",
+"h": "5c40e06ea1a500ab"
 },
 "/traps/lasker-trap/": {
-"d": "2026-11-21",
-"h": "e22ad574a295c734"
+"d": "2026-12-05",
+"h": "7fa9bcf1cb9192a2"
 },
 "/traps/legals-mate/": {
-"d": "2026-11-21",
-"h": "013c368da199fb90"
+"d": "2026-12-05",
+"h": "afb6dc60729fb67a"
 },
 "/traps/london-system-trap/": {
-"d": "2026-11-29",
-"h": "40a6138d9694fff6"
+"d": "2026-12-05",
+"h": "9e98d4ae97b9fe46"
 },
 "/traps/magnus-smith-trap/": {
-"d": "2026-11-21",
-"h": "66fe0b45221151f3"
+"d": "2026-12-05",
+"h": "a91ee5f63cd17a1a"
 },
 "/traps/mortimer-trap/": {
-"d": "2026-11-21",
-"h": "677bbd657fb4d468"
+"d": "2026-12-05",
+"h": "c00125642924107b"
 },
 "/traps/noahs-ark-trap/": {
-"d": "2026-11-21",
-"h": "e0ab64dfe1b78bfa"
+"d": "2026-12-05",
+"h": "90c0896fe67fb267"
+},
+"/traps/owens-defence-trap/": {
+"d": "2026-12-05",
+"h": "f8f62aeca1c517de"
 },
 "/traps/petrov-trap/": {
-"d": "2026-11-21",
-"h": "c5dc2e8fe9d44775"
+"d": "2026-12-05",
+"h": "39378e8473cd087d"
 },
 "/traps/scholars-mate/": {
-"d": "2026-11-21",
-"h": "60615d48fe450a23"
+"d": "2026-12-05",
+"h": "e050c4deb22bfc8e"
 },
 "/traps/siberian-trap/": {
-"d": "2026-11-21",
-"h": "482934479f41066c"
+"d": "2026-12-05",
+"h": "2c3ea79e528a7e1d"
 },
 "/traps/stafford-gambit/": {
-"d": "2026-11-21",
-"h": "32cc429f3faa703d"
+"d": "2026-12-05",
+"h": "3a40f68a4393e439"
+},
+"/traps/tennison-icbm-trap/": {
+"d": "2026-12-05",
+"h": "4dcbe5ea4f5bcb65"
 },
 "/videos/": {
 "d": "2026-11-22",
