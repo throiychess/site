@@ -384,6 +384,38 @@ TRAPS = [
                 11: ("CHECKMATE", "6.Nd6#", "Check, and the e-pawn can't take: the queen on e2 pins it. Black's own pieces block every other square.", ["d6", "e2", "!e8"])},
          fix=["Play 5…Ndf6, 5…Qc7 or 5…Nb6 instead. The knight on e4 gets challenged and the king has air.",
               "Before the natural move, ask what it takes away from your own king."]),
+    dict(slug="tennison-icbm-trap", name="ICBM Trap", opening="Tennison Gambit", side="White sets it", mate=False,
+         title="ICBM Trap (Tennison Gambit): how to stop it",
+         hook="One small pawn move, h6, and White wins the queen on move eight.",
+         simple="In the Tennison Gambit White gives a pawn and sends the knight to g5. If Black chases it with the h-pawn, the knight takes on f7. After the king takes back, a bishop check on g6 clears the way and White's queen takes Black's queen. Stop it with bishop to f5 on move three, or pawn to e6 instead of h6.",
+         intro="After 1.Nf3 d5 2.e4 dxe4 3.Ng5 Nf6 4.d3 exd3 5.Bxd3 the move 5…h6?? loses the queen: 6.Nxf7 Kxf7 7.Bg6+ and 8.Qxd8. "
+               "5…e6 keeps Black a pawn up.",
+         moves="Nf3 d5 e4 dxe4 Ng5 Nf6 d3 exd3 Bxd3 h6 Nxf7 Kxf7 Bg6+ Kxg6 Qxd8",
+         notes={0: ("START", "", "The ICBM Trap. Step through the moves."),
+                3: ("THE GAMBIT", "2.e4", "White offers a pawn.", ["e4"]),
+                5: ("THE KNIGHT", "3.Ng5", "The knight attacks the pawn on e4.", ["g5", "e4"]),
+                10: ("THE BLUNDER", "5…h6??", "It chases the knight, but the square g6 gets weaker.", ["!g6"]),
+                11: ("THE SACRIFICE", "6.Nxf7!", "The knight takes on f7.", ["!f7"]),
+                13: ("CHECK", "7.Bg6+", "The bishop steps aside with check, and White's queen now sees d8.", ["g6", "!d8"]),
+                15: ("QUEEN LOST", "8.Qxd8", "White has the queen.", ["d8"])},
+         fix=["Play 3…Bf5 early, or 5…e6 instead of 5…h6.",
+              "Before you chase a piece with a pawn, ask which square the pawn stops guarding."]),
+    dict(slug="owens-defence-trap", name="Owen's Defence Trap", opening="Owen's Defence", side="White sets it", mate=True,
+         title="Owen's Defence Trap: mate on move 8 and how to avoid it",
+         hook="Black attacks your rook. Four moves later it is mate.",
+         simple="In Owen's Defence Black plays b6 and puts a bishop on b7. If Black then pushes the f-pawn to win your center pawn, you take it and let the bishop grab on g2. Your queen checks on h5, your pawn runs to h7, and your bishop gives mate on g6. With Black, keep the f-pawn at home and play e6.",
+         intro="After 1.e4 b6 2.d4 Bb7 3.Bd3 the move 3…f5? allows 4.exf5 Bxg2 5.Qh5+ g6 6.fxg6. If now 6…Nf6??, then 7.gxh7+ Nxh5 8.Bg6#. "
+               "3…e6 is calm and solid.",
+         moves="e4 b6 d4 Bb7 Bd3 f5 exf5 Bxg2 Qh5+ g6 fxg6 Nf6 gxh7+ Nxh5 Bg6#",
+         notes={0: ("START", "", "A trap in Owen's Defence. Step through the moves."),
+                6: ("THE GREEDY MOVE", "3…f5?", "Black attacks the pawn on e4, but opens the way to the king.", ["f5", "!e8"]),
+                8: ("THE BAIT", "4…Bxg2", "Black's bishop now attacks the rook.", ["g2", "!h1"]),
+                9: ("CHECK", "5.Qh5+", "Black has only one move.", ["h5", "!e8"]),
+                12: ("THE BLUNDER", "6…Nf6??", "The knight attacks the queen, but the king stays trapped.", ["!f6"]),
+                13: ("CHECK", "7.gxh7+", "The pawn moves away and the queen gives check.", ["h5", "!e8"]),
+                15: ("CHECKMATE", "8.Bg6#", "The bishop gives mate.", ["g6", "!e8"])},
+         fix=["Play 3…e6 and leave the f-pawn at home.",
+              "Before you grab material, look at the checks against your own king."]),
 ]
 
 # ---------------------------------------------------------------------------------------------
@@ -710,6 +742,39 @@ GUIDES = {
             ("Why can't the e-pawn take the knight on d6?", "Because the queen on e2 pins it against the king along the e-file, once the knight has left e4."),
             ("Where does the name Caro-Kann come from?", "From Marcus Kann, who played 1...c6 in the 1880s, and Horatio Caro, who published analysis of it in 1886. Where exactly the joint name comes from isn't clear, according to chess historian Edward Winter."),
             ("What is the lesson?", "Before the natural move, ask what it takes away from your own king.")]),
+    "tennison-icbm-trap": dict(
+        title="ICBM Trap: how to keep your queen against the Tennison Gambit",
+        desc="How the ICBM Trap in the Tennison Gambit works, step by step on the board, and the two ways Black stops it.",
+        guide=[
+            dict(h="Early way out: bishop to f5", board=dict(moves="Nf3 d5 e4 dxe4 Ng5", arrows=["g:c8f5"]), p=[
+                "On move three, bring your bishop to f5. It protects the pawn on e4 and you are doing well."]),
+            dict(h="Where the danger starts", board=dict(moves="Nf3 d5 e4 dxe4 Ng5 Nf6 d3 exd3 Bxd3", arrows=["r:d3h7"]), p=[
+                "White's bishop and knight both point at your king side."]),
+            dict(h="The fix: pawn to e6", board=dict(moves="Nf3 d5 e4 dxe4 Ng5 Nf6 d3 exd3 Bxd3", arrows=["g:e7e6"]), p=[
+                "Play pawn to e6. It is calm, and you keep an extra pawn."]),
+            dict(h="The mistake: pawn to h6", board=dict(moves="Nf3 d5 e4 dxe4 Ng5 Nf6 d3 exd3 Bxd3 h6", rings=["!g6"], arrows=["r:g5f7"]), p=[
+                "The knight takes on f7. After your king takes back, the bishop checks on g6 and your queen is lost."]),
+        ],
+        qa=[("How do I stop the ICBM Trap?", "Play 3...Bf5, or later 5...e6 instead of 5...h6."),
+            ("Why is it called ICBM?", "ICBM stands for Intercontinental Ballistic Missile. The nickname comes from a joke video on YouTube from 2020."),
+            ("Who was Tennison?", "Otto Tennison (1834-1909), a Danish-American chess player. The gambit carries his name."),
+            ("What is the lesson?", "A pawn move can leave a square behind it weak.")]),
+    "owens-defence-trap": dict(
+        title="Owen's Defence Trap: how to avoid the mate on g6",
+        desc="How the Owen's Defence trap works, step by step on the board, and the calm move that avoids it.",
+        guide=[
+            dict(h="The moment to be careful", board=dict(moves="e4 b6 d4 Bb7 Bd3", arrows=["r:b7e4"]), p=[
+                "Your bishop on b7 aims at the pawn on e4, and White protects it."]),
+            dict(h="The fix: pawn to e6", board=dict(moves="e4 b6 d4 Bb7 Bd3", arrows=["g:e7e6"]), p=[
+                "Play pawn to e6. It keeps your king covered."]),
+            dict(h="The mistake: pawn to f5", board=dict(moves="e4 b6 d4 Bb7 Bd3 f5", rings=["!e8"]), p=[
+                "The f-pawn leaves your king. White simply takes it, and after you grab on g2 the queen checks on h5."]),
+            dict(h="The mate", board=dict(moves="e4 b6 d4 Bb7 Bd3 f5 exf5 Bxg2 Qh5+ g6 fxg6 Nf6 gxh7+ Nxh5 Bg6#", rings=["!e8"]), p=[
+                "White gives up the queen, and the bishop mates on g6."]),
+        ],
+        qa=[("How do I avoid the Owen's Defence trap?", "After 1.e4 b6 2.d4 Bb7 3.Bd3, don't play 3...f5. Play 3...e6."),
+            ("How old is this idea?", "About four hundred years: it appears with the Italian player Gioachino Greco."),
+            ("What is the lesson?", "Before you grab material, look at the checks against your own king.")]),
 }
 for _t in TRAPS:
     if _t["slug"] in GUIDES: _t.update(GUIDES[_t["slug"]])
