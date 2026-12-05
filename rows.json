@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-04T04:38:14Z",
-"start": "2026-09-06",
-"end": "2026-12-04",
+"generated": "2026-12-05T12:20:01Z",
+"start": "2026-09-07",
+"end": "2026-12-05",
 "rows": [
 {
 "kind": "source",
 "key": "(direct)",
 "label": "Direct of onbekend",
-"value": 110,
+"value": 111,
 "group": "Direct"
 },
 {
@@ -26,6 +26,13 @@
 },
 {
 "kind": "source",
+"key": "Google",
+"label": "Google",
+"value": 9,
+"group": "Website"
+},
+{
+"kind": "source",
 "key": "urlscan.io",
 "label": "urlscan.io",
 "value": 9,
@@ -37,13 +44,6 @@
 "label": "www.facebook.com",
 "value": 9,
 "group": "Social"
-},
-{
-"kind": "source",
-"key": "Google",
-"label": "Google",
-"value": 7,
-"group": "Website"
 },
 {
 "kind": "source",
@@ -77,7 +77,7 @@
 "kind": "country",
 "key": "US",
 "label": "United States",
-"value": 57,
+"value": 58,
 "group": ""
 },
 {
@@ -308,7 +308,7 @@
 "kind": "device",
 "key": "desktop",
 "label": "Computer",
-"value": 219,
+"value": 220,
 "group": ""
 },
 {
@@ -322,7 +322,7 @@
 "kind": "browser",
 "key": "Chrome",
 "label": "Chrome",
-"value": 248,
+"value": 249,
 "group": ""
 },
 {
@@ -357,7 +357,7 @@
 "kind": "system",
 "key": "Linux",
 "label": "Linux",
-"value": 20,
+"value": 21,
 "group": ""
 },
 {
@@ -622,14 +622,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-04T04:38:14Z",
+"label": "2026-12-05T12:20:01Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-09-06",
+"label": "2026-09-07",
 "value": 0,
 "group": ""
 }

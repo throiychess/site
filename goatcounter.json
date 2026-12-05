@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T04:38:14Z",
- "start": "2026-09-06",
- "end": "2026-12-04",
+ "generated": "2026-12-05T12:20:01Z",
+ "start": "2026-09-07",
+ "end": "2026-12-05",
  "hits": {
   "error": 404
  },
@@ -9,7 +9,7 @@
   "stats": [
    {
     "name": "",
-    "count": 110,
+    "count": 111,
     "ref_scheme": "o"
    },
    {
@@ -25,6 +25,12 @@
     "ref_scheme": "c"
    },
    {
+    "id": "Google",
+    "name": "Google",
+    "count": 9,
+    "ref_scheme": "g"
+   },
+   {
     "id": "urlscan.io",
     "name": "urlscan.io",
     "count": 9,
@@ -35,12 +41,6 @@
     "name": "www.facebook.com",
     "count": 9,
     "ref_scheme": "h"
-   },
-   {
-    "id": "Google",
-    "name": "Google",
-    "count": 7,
-    "ref_scheme": "g"
    },
    {
     "id": "www.youtube.com",
@@ -68,7 +68,7 @@
    {
     "id": "Chrome",
     "name": "Chrome",
-    "count": 248
+    "count": 249
    },
    {
     "id": "Safari",
@@ -98,7 +98,7 @@
    {
     "id": "Linux",
     "name": "Linux",
-    "count": 20
+    "count": 21
    },
    {
     "id": "macOS",
@@ -128,7 +128,7 @@
    {
     "id": "desktop",
     "name": "",
-    "count": 219
+    "count": 220
    },
    {
     "id": "desktophd",
@@ -153,7 +153,7 @@
    {
     "id": "US",
     "name": "United States",
-    "count": 57
+    "count": 58
    },
    {
     "id": "BG",
