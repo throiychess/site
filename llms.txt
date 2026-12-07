@@ -35,6 +35,7 @@
 
 ## Videos
 - [All Shorts](https://throiychess.com/shorts/)
+- [ICBM Trap: Win the Queen on Move 8](https://www.youtube.com/shorts/q7vaESTqPIQ): This knight move looks crazy. It wins a queen.
 - [Carlsen vs Smirin: One Pawn Too Greedy](https://www.youtube.com/shorts/DyvR8F6fqwU): One pawn too greedy, against Magnus Carlsen.
 - [Gukesh vs Sindarov Game 7: almost zugzwang, engine says all zeros](https://www.youtube.com/shorts/sfn_TuI2f1M): Gukesh called this position almost zugzwang. The engine says: all zeros.
 - [Caro-Kann Mate in 6: Can You See It?](https://www.youtube.com/shorts/s3hnMTmCptk): You're Black in the Caro-Kann. White just played queen e2. Mate in six. Can you see how?
