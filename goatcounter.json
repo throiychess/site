@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-07T13:55:38Z",
- "start": "2026-09-09",
- "end": "2026-12-07",
+ "generated": "2026-12-08T14:43:29Z",
+ "start": "2026-09-10",
+ "end": "2026-12-08",
  "hits": {
   "error": 404
  },
@@ -15,7 +15,7 @@
    {
     "id": "YouTube",
     "name": "YouTube",
-    "count": 76,
+    "count": 80,
     "ref_scheme": "c"
    },
    {
@@ -23,6 +23,12 @@
     "name": "site",
     "count": 28,
     "ref_scheme": "c"
+   },
+   {
+    "id": "www.facebook.com",
+    "name": "www.facebook.com",
+    "count": 10,
+    "ref_scheme": "h"
    },
    {
     "id": "Google",
@@ -33,12 +39,6 @@
    {
     "id": "urlscan.io",
     "name": "urlscan.io",
-    "count": 9,
-    "ref_scheme": "h"
-   },
-   {
-    "id": "www.facebook.com",
-    "name": "www.facebook.com",
     "count": 9,
     "ref_scheme": "h"
    },
@@ -68,7 +68,7 @@
    {
     "id": "Chrome",
     "name": "Chrome",
-    "count": 250
+    "count": 255
    },
    {
     "id": "Safari",
@@ -88,7 +88,7 @@
    {
     "id": "Windows",
     "name": "Windows",
-    "count": 228
+    "count": 233
    },
    {
     "id": "iOS",
@@ -128,12 +128,12 @@
    {
     "id": "desktop",
     "name": "",
-    "count": 221
+    "count": 225
    },
    {
     "id": "desktophd",
     "name": "",
-    "count": 6
+    "count": 7
    },
    {
     "id": "unknown",
@@ -176,13 +176,13 @@
     "count": 16
    },
    {
-    "id": "GB",
-    "name": "United Kingdom",
-    "count": 6
-   },
-   {
     "id": "HK",
     "name": "Hong Kong",
+    "count": 10
+   },
+   {
+    "id": "GB",
+    "name": "United Kingdom",
     "count": 6
    },
    {
@@ -221,14 +221,14 @@
     "count": 3
    },
    {
-    "id": "TH",
-    "name": "Thailand",
+    "id": "IE",
+    "name": "Ireland",
     "count": 3
    },
    {
-    "id": "IE",
-    "name": "Ireland",
-    "count": 2
+    "id": "TH",
+    "name": "Thailand",
+    "count": 3
    },
    {
     "id": "MX",
@@ -358,6 +358,11 @@
    {
     "id": "85423",
     "name": "caro-kann-mate-in-6",
+    "count": 4
+   },
+   {
+    "id": "87623",
+    "name": "icbm-trap",
     "count": 4
    },
    {

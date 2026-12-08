@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-07T13:55:38Z",
-"start": "2026-09-09",
-"end": "2026-12-07",
+"generated": "2026-12-08T14:43:29Z",
+"start": "2026-09-10",
+"end": "2026-12-08",
 "rows": [
 {
 "kind": "source",
@@ -14,7 +14,7 @@
 "kind": "source",
 "key": "YouTube",
 "label": "YouTube",
-"value": 76,
+"value": 80,
 "group": "Website"
 },
 {
@@ -23,6 +23,13 @@
 "label": "site",
 "value": 28,
 "group": "Website"
+},
+{
+"kind": "source",
+"key": "www.facebook.com",
+"label": "www.facebook.com",
+"value": 10,
+"group": "Social"
 },
 {
 "kind": "source",
@@ -37,13 +44,6 @@
 "label": "urlscan.io",
 "value": 9,
 "group": "Bot of scanner"
-},
-{
-"kind": "source",
-"key": "www.facebook.com",
-"label": "www.facebook.com",
-"value": 9,
-"group": "Social"
 },
 {
 "kind": "source",
@@ -110,15 +110,15 @@
 },
 {
 "kind": "country",
-"key": "GB",
-"label": "United Kingdom",
-"value": 6,
+"key": "HK",
+"label": "Hong Kong",
+"value": 10,
 "group": ""
 },
 {
 "kind": "country",
-"key": "HK",
-"label": "Hong Kong",
+"key": "GB",
+"label": "United Kingdom",
 "value": 6,
 "group": ""
 },
@@ -173,16 +173,16 @@
 },
 {
 "kind": "country",
-"key": "TH",
-"label": "Thailand",
+"key": "IE",
+"label": "Ireland",
 "value": 3,
 "group": ""
 },
 {
 "kind": "country",
-"key": "IE",
-"label": "Ireland",
-"value": 2,
+"key": "TH",
+"label": "Thailand",
+"value": 3,
 "group": ""
 },
 {
@@ -308,21 +308,21 @@
 "kind": "device",
 "key": "desktop",
 "label": "Computer",
-"value": 221,
+"value": 225,
 "group": ""
 },
 {
 "kind": "device",
 "key": "desktophd",
 "label": "Computer (groot scherm)",
-"value": 6,
+"value": 7,
 "group": ""
 },
 {
 "kind": "browser",
 "key": "Chrome",
 "label": "Chrome",
-"value": 250,
+"value": 255,
 "group": ""
 },
 {
@@ -343,7 +343,7 @@
 "kind": "system",
 "key": "Windows",
 "label": "Windows",
-"value": 228,
+"value": 233,
 "group": ""
 },
 {
@@ -441,6 +441,13 @@
 "kind": "campaign",
 "key": "85423",
 "label": "caro-kann-mate-in-6",
+"value": 4,
+"group": ""
+},
+{
+"kind": "campaign",
+"key": "87623",
+"label": "icbm-trap",
 "value": 4,
 "group": ""
 },
@@ -622,14 +629,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-07T13:55:38Z",
+"label": "2026-12-08T14:43:29Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-09-09",
+"label": "2026-09-10",
 "value": 0,
 "group": ""
 }
