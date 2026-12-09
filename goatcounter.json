@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T14:43:29Z",
- "start": "2026-09-10",
- "end": "2026-12-08",
+ "generated": "2026-12-09T17:06:32Z",
+ "start": "2026-09-11",
+ "end": "2026-12-09",
  "hits": {
   "error": 404
  },
@@ -15,7 +15,7 @@
    {
     "id": "YouTube",
     "name": "YouTube",
-    "count": 80,
+    "count": 82,
     "ref_scheme": "c"
    },
    {
@@ -68,7 +68,7 @@
    {
     "id": "Chrome",
     "name": "Chrome",
-    "count": 255
+    "count": 261
    },
    {
     "id": "Safari",
@@ -88,7 +88,7 @@
    {
     "id": "Windows",
     "name": "Windows",
-    "count": 233
+    "count": 239
    },
    {
     "id": "iOS",
@@ -128,7 +128,7 @@
    {
     "id": "desktop",
     "name": "",
-    "count": 225
+    "count": 231
    },
    {
     "id": "desktophd",
@@ -178,7 +178,7 @@
    {
     "id": "HK",
     "name": "Hong Kong",
-    "count": 10
+    "count": 16
    },
    {
     "id": "GB",
@@ -366,6 +366,11 @@
     "count": 4
    },
    {
+    "id": "88489",
+    "name": "owens-defence-trap",
+    "count": 4
+   },
+   {
     "id": "83428",
     "name": "anastasias-mate",
     "count": 3
@@ -453,6 +458,11 @@
    {
     "id": "83810",
     "name": "puzzle-4",
+    "count": 2
+   },
+   {
+    "id": "88066",
+    "name": "puzzle-5",
     "count": 2
    },
    {
