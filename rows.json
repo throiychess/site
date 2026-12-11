@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-10T18:39:27Z",
-"start": "2026-09-12",
-"end": "2026-12-10",
+"generated": "2026-12-11T19:54:54Z",
+"start": "2026-09-13",
+"end": "2026-12-11",
 "rows": [
 {
 "kind": "source",
 "key": "(direct)",
 "label": "Direct of onbekend",
-"value": 112,
+"value": 113,
 "group": "Direct"
 },
 {
@@ -28,7 +28,7 @@
 "kind": "source",
 "key": "www.facebook.com",
 "label": "www.facebook.com",
-"value": 10,
+"value": 11,
 "group": "Social"
 },
 {
@@ -643,14 +643,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-10T18:39:27Z",
+"label": "2026-12-11T19:54:54Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-09-12",
+"label": "2026-09-13",
 "value": 0,
 "group": ""
 }
