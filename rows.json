@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-13T18:06:50Z",
-"start": "2026-09-15",
-"end": "2026-12-13",
+"generated": "2026-12-14T19:47:22Z",
+"start": "2026-09-16",
+"end": "2026-12-14",
 "rows": [
 {
 "kind": "source",
 "key": "(direct)",
 "label": "Direct of onbekend",
-"value": 114,
+"value": 115,
 "group": "Direct"
 },
 {
@@ -194,6 +194,13 @@
 },
 {
 "kind": "country",
+"key": "SE",
+"label": "Sweden",
+"value": 2,
+"group": ""
+},
+{
+"kind": "country",
 "key": "AL",
 "label": "Albania",
 "value": 1,
@@ -315,7 +322,7 @@
 "kind": "device",
 "key": "desktop",
 "label": "Computer",
-"value": 233,
+"value": 235,
 "group": ""
 },
 {
@@ -329,7 +336,7 @@
 "kind": "browser",
 "key": "Chrome",
 "label": "Chrome",
-"value": 267,
+"value": 269,
 "group": ""
 },
 {
@@ -350,7 +357,7 @@
 "kind": "system",
 "key": "Windows",
 "label": "Windows",
-"value": 240,
+"value": 242,
 "group": ""
 },
 {
@@ -600,6 +607,13 @@
 },
 {
 "kind": "campaign",
+"key": "90536",
+"label": "wk-final-5-moves",
+"value": 2,
+"group": ""
+},
+{
+"kind": "campaign",
 "key": "60576",
 "label": "bio",
 "value": 1,
@@ -650,14 +664,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-13T18:06:50Z",
+"label": "2026-12-14T19:47:22Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-09-15",
+"label": "2026-09-16",
 "value": 0,
 "group": ""
 }
