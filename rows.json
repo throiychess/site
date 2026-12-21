@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-20T09:36:48Z",
-"start": "2026-09-22",
-"end": "2026-12-20",
+"generated": "2026-12-21T10:57:43Z",
+"start": "2026-09-23",
+"end": "2026-12-21",
 "rows": [
 {
 "kind": "source",
@@ -21,14 +21,14 @@
 "kind": "source",
 "key": "site",
 "label": "site",
-"value": 28,
+"value": 29,
 "group": "Website"
 },
 {
 "kind": "source",
 "key": "Google",
 "label": "Google",
-"value": 11,
+"value": 13,
 "group": "Website"
 },
 {
@@ -671,14 +671,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-20T09:36:48Z",
+"label": "2026-12-21T10:57:43Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-09-22",
+"label": "2026-09-23",
 "value": 0,
 "group": ""
 }
