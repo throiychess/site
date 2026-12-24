@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T10:34:23Z",
- "start": "2026-09-25",
- "end": "2026-12-23",
+ "generated": "2026-12-24T10:45:03Z",
+ "start": "2026-09-26",
+ "end": "2026-12-24",
  "hits": {
   "error": 404
  },
@@ -9,7 +9,7 @@
   "stats": [
    {
     "name": "",
-    "count": 118,
+    "count": 119,
     "ref_scheme": "o"
    },
    {
@@ -68,7 +68,7 @@
    {
     "id": "Chrome",
     "name": "Chrome",
-    "count": 277
+    "count": 282
    },
    {
     "id": "Safari",
@@ -88,7 +88,7 @@
    {
     "id": "Windows",
     "name": "Windows",
-    "count": 248
+    "count": 250
    },
    {
     "id": "iOS",
@@ -108,7 +108,7 @@
    {
     "id": "Android",
     "name": "Android",
-    "count": 2
+    "count": 5
    }
   ],
   "more": false
@@ -118,17 +118,17 @@
    {
     "id": "phone",
     "name": "",
-    "count": 53
+    "count": 56
    },
    {
     "id": "tablet",
     "name": "",
-    "count": 51
+    "count": 52
    },
    {
     "id": "desktop",
     "name": "",
-    "count": 242
+    "count": 243
    },
    {
     "id": "desktophd",
@@ -153,7 +153,7 @@
    {
     "id": "US",
     "name": "United States",
-    "count": 77
+    "count": 79
    },
    {
     "id": "BG",
@@ -233,6 +233,11 @@
    {
     "id": "IE",
     "name": "Ireland",
+    "count": 3
+   },
+   {
+    "id": "JP",
+    "name": "Japan",
     "count": 3
    },
    {

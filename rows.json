@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-23T10:34:23Z",
-"start": "2026-09-25",
-"end": "2026-12-23",
+"generated": "2026-12-24T10:45:03Z",
+"start": "2026-09-26",
+"end": "2026-12-24",
 "rows": [
 {
 "kind": "source",
 "key": "(direct)",
 "label": "Direct of onbekend",
-"value": 118,
+"value": 119,
 "group": "Direct"
 },
 {
@@ -77,7 +77,7 @@
 "kind": "country",
 "key": "US",
 "label": "United States",
-"value": 77,
+"value": 79,
 "group": ""
 },
 {
@@ -189,6 +189,13 @@
 "kind": "country",
 "key": "IE",
 "label": "Ireland",
+"value": 3,
+"group": ""
+},
+{
+"kind": "country",
+"key": "JP",
+"label": "Japan",
 "value": 3,
 "group": ""
 },
@@ -308,21 +315,21 @@
 "kind": "device",
 "key": "phone",
 "label": "Telefoon",
-"value": 53,
+"value": 56,
 "group": ""
 },
 {
 "kind": "device",
 "key": "tablet",
 "label": "Tablet",
-"value": 51,
+"value": 52,
 "group": ""
 },
 {
 "kind": "device",
 "key": "desktop",
 "label": "Computer",
-"value": 242,
+"value": 243,
 "group": ""
 },
 {
@@ -336,7 +343,7 @@
 "kind": "browser",
 "key": "Chrome",
 "label": "Chrome",
-"value": 277,
+"value": 282,
 "group": ""
 },
 {
@@ -357,7 +364,7 @@
 "kind": "system",
 "key": "Windows",
 "label": "Windows",
-"value": 248,
+"value": 250,
 "group": ""
 },
 {
@@ -385,7 +392,7 @@
 "kind": "system",
 "key": "Android",
 "label": "Android",
-"value": 2,
+"value": 5,
 "group": ""
 },
 {
@@ -685,14 +692,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-23T10:34:23Z",
+"label": "2026-12-24T10:45:03Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-09-25",
+"label": "2026-09-26",
 "value": 0,
 "group": ""
 }
