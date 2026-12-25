@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-24T10:45:03Z",
-"start": "2026-09-26",
-"end": "2026-12-24",
+"generated": "2026-12-25T10:53:22Z",
+"start": "2026-09-27",
+"end": "2026-12-25",
 "rows": [
 {
 "kind": "source",
 "key": "(direct)",
 "label": "Direct of onbekend",
-"value": 119,
+"value": 121,
 "group": "Direct"
 },
 {
@@ -28,7 +28,7 @@
 "kind": "source",
 "key": "Google",
 "label": "Google",
-"value": 15,
+"value": 17,
 "group": "Website"
 },
 {
@@ -77,7 +77,7 @@
 "kind": "country",
 "key": "US",
 "label": "United States",
-"value": 79,
+"value": 82,
 "group": ""
 },
 {
@@ -131,6 +131,13 @@
 },
 {
 "kind": "country",
+"key": "ES",
+"label": "Spain",
+"value": 4,
+"group": ""
+},
+{
+"kind": "country",
 "key": "FR",
 "label": "France",
 "value": 4,
@@ -168,13 +175,6 @@
 "kind": "country",
 "key": "AZ",
 "label": "Azerbaijan",
-"value": 3,
-"group": ""
-},
-{
-"kind": "country",
-"key": "ES",
-"label": "Spain",
 "value": 3,
 "group": ""
 },
@@ -264,6 +264,13 @@
 },
 {
 "kind": "country",
+"key": "LT",
+"label": "Republic of Lithuania",
+"value": 1,
+"group": ""
+},
+{
+"kind": "country",
 "key": "MA",
 "label": "Morocco",
 "value": 1,
@@ -315,7 +322,7 @@
 "kind": "device",
 "key": "phone",
 "label": "Telefoon",
-"value": 56,
+"value": 58,
 "group": ""
 },
 {
@@ -329,7 +336,7 @@
 "kind": "device",
 "key": "desktop",
 "label": "Computer",
-"value": 243,
+"value": 246,
 "group": ""
 },
 {
@@ -343,14 +350,14 @@
 "kind": "browser",
 "key": "Chrome",
 "label": "Chrome",
-"value": 282,
+"value": 285,
 "group": ""
 },
 {
 "kind": "browser",
 "key": "Safari",
 "label": "Safari",
-"value": 69,
+"value": 71,
 "group": ""
 },
 {
@@ -371,14 +378,14 @@
 "kind": "system",
 "key": "iOS",
 "label": "iOS",
-"value": 51,
+"value": 53,
 "group": ""
 },
 {
 "kind": "system",
 "key": "macOS",
 "label": "macOS",
-"value": 37,
+"value": 40,
 "group": ""
 },
 {
@@ -692,14 +699,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-24T10:45:03Z",
+"label": "2026-12-25T10:53:22Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-09-26",
+"label": "2026-09-27",
 "value": 0,
 "group": ""
 }

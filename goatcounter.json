@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T10:45:03Z",
- "start": "2026-09-26",
- "end": "2026-12-24",
+ "generated": "2026-12-25T10:53:22Z",
+ "start": "2026-09-27",
+ "end": "2026-12-25",
  "hits": {
   "error": 404
  },
@@ -9,7 +9,7 @@
   "stats": [
    {
     "name": "",
-    "count": 119,
+    "count": 121,
     "ref_scheme": "o"
    },
    {
@@ -27,7 +27,7 @@
    {
     "id": "Google",
     "name": "Google",
-    "count": 15,
+    "count": 17,
     "ref_scheme": "g"
    },
    {
@@ -68,12 +68,12 @@
    {
     "id": "Chrome",
     "name": "Chrome",
-    "count": 282
+    "count": 285
    },
    {
     "id": "Safari",
     "name": "Safari",
-    "count": 69
+    "count": 71
    },
    {
     "id": "Firefox",
@@ -93,12 +93,12 @@
    {
     "id": "iOS",
     "name": "iOS",
-    "count": 51
+    "count": 53
    },
    {
     "id": "macOS",
     "name": "macOS",
-    "count": 37
+    "count": 40
    },
    {
     "id": "Linux",
@@ -118,7 +118,7 @@
    {
     "id": "phone",
     "name": "",
-    "count": 56
+    "count": 58
    },
    {
     "id": "tablet",
@@ -128,7 +128,7 @@
    {
     "id": "desktop",
     "name": "",
-    "count": 243
+    "count": 246
    },
    {
     "id": "desktophd",
@@ -153,7 +153,7 @@
    {
     "id": "US",
     "name": "United States",
-    "count": 79
+    "count": 82
    },
    {
     "id": "BG",
@@ -191,6 +191,11 @@
     "count": 5
    },
    {
+    "id": "ES",
+    "name": "Spain",
+    "count": 4
+   },
+   {
     "id": "FR",
     "name": "France",
     "count": 4
@@ -218,11 +223,6 @@
    {
     "id": "AZ",
     "name": "Azerbaijan",
-    "count": 3
-   },
-   {
-    "id": "ES",
-    "name": "Spain",
     "count": 3
    },
    {
@@ -283,6 +283,11 @@
    {
     "id": "GR",
     "name": "Greece",
+    "count": 1
+   },
+   {
+    "id": "LT",
+    "name": "Republic of Lithuania",
     "count": 1
    },
    {
