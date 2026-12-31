@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-30T10:59:51Z",
-"start": "2026-10-02",
-"end": "2026-12-30",
+"generated": "2026-12-31T11:21:06Z",
+"start": "2026-10-03",
+"end": "2026-12-31",
 "rows": [
 {
 "kind": "source",
 "key": "(direct)",
 "label": "Direct of onbekend",
-"value": 125,
+"value": 126,
 "group": "Direct"
 },
 {
@@ -77,7 +77,7 @@
 "kind": "country",
 "key": "US",
 "label": "United States",
-"value": 82,
+"value": 83,
 "group": ""
 },
 {
@@ -336,7 +336,7 @@
 "kind": "device",
 "key": "desktop",
 "label": "Computer",
-"value": 248,
+"value": 249,
 "group": ""
 },
 {
@@ -350,7 +350,7 @@
 "kind": "browser",
 "key": "Chrome",
 "label": "Chrome",
-"value": 291,
+"value": 292,
 "group": ""
 },
 {
@@ -392,7 +392,7 @@
 "kind": "system",
 "key": "Linux",
 "label": "Linux",
-"value": 28,
+"value": 29,
 "group": ""
 },
 {
@@ -706,14 +706,14 @@
 {
 "kind": "meta",
 "key": "generated",
-"label": "2026-12-30T10:59:51Z",
+"label": "2026-12-31T11:21:06Z",
 "value": 0,
 "group": ""
 },
 {
 "kind": "meta",
 "key": "start",
-"label": "2026-10-02",
+"label": "2026-10-03",
 "value": 0,
 "group": ""
 }
